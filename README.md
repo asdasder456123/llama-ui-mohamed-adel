@@ -7,7 +7,7 @@ A modern, feature-rich web interface for llama-server built with SvelteKit. This
 - **MODEL mode** - Single model operation (standard llama-server)
 - **ROUTER mode** - Multi-model operation with dynamic model loading/unloading
 
-https://raw.githubusercontent.com/ggml-org/llama.brand/refs/heads/master/cover/llama-cpp/cover-llama-cpp-dark.svg
+
 ---
 
 ## Table of Contents
